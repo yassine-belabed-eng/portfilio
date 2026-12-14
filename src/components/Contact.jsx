@@ -1,9 +1,10 @@
 import { links } from '../data/portfolio.js';
-import { GitHubIcon, LinkedInIcon, MailIcon } from './ui/Icons.jsx';
+import { GitHubIcon, LinkedInIcon, MailIcon, WhatsAppIcon } from './ui/Icons.jsx';
 import Section, { Reveal } from './ui/Section.jsx';
 
 const channels = [
   { label: 'E-mail', value: links.email, href: `mailto:${links.email}`, Icon: MailIcon, external: false },
+  { label: 'WhatsApp', value: links.whatsapp, href: links.whatsappUrl, Icon: WhatsAppIcon, external: true },
   { label: 'LinkedIn', value: 'yassine-belabed-6353b3364', href: links.linkedin, Icon: LinkedInIcon, external: true },
   { label: 'GitHub', value: 'yassine-belabed-eng', href: links.github, Icon: GitHubIcon, external: true },
 ];
@@ -13,10 +14,10 @@ export default function Contact() {
     <Section id="contact" index={7} title="Contact">
       <Reveal className="max-w-2xl">
         <p className="text-lg leading-relaxed text-muted">
-          À la recherche d'un stage PFE en développement logiciel. Pour échanger, écrivez-moi par e-mail ou sur LinkedIn.
+          À la recherche d'un stage PFE en développement logiciel. Pour échanger, écrivez-moi par e-mail, sur WhatsApp ou sur LinkedIn.
         </p>
       </Reveal>
-      <ul className="mt-10 grid gap-4 md:grid-cols-3">
+      <ul className="mt-10 grid gap-4 md:grid-cols-2">
         {channels.map(({ label, value, href, Icon, external }) => (
           <Reveal as="li" key={label}>
             <a

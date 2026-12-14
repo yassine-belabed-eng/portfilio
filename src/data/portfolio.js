@@ -20,6 +20,8 @@ export const links = {
   email: 'belabedyassine6@gmail.com',
   linkedin: 'https://www.linkedin.com/in/yassine-belabed-6353b3364/',
   github: 'https://github.com/yassine-belabed-eng',
+  whatsapp: '+216 55 216 310',
+  whatsappUrl: 'https://wa.me/21655216310',
 };
 
 export const navItems = [
